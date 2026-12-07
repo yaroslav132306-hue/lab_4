@@ -1,0 +1,7 @@
+pandas>=2.2,<3
+numpy
+pyarrow
+tables
+SQLAlchemy>=2,<3
+duckdb
+openpyxl

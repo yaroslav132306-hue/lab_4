@@ -1,0 +1,10 @@
+CREATE TABLE Schools (id INTEGER PRIMARY KEY, name TEXT NOT NULL, capacity INTEGER NOT NULL);
+CREATE TABLE Teachers (
+ id INTEGER PRIMARY KEY, name TEXT NOT NULL, school_id INTEGER REFERENCES Schools(id),
+ hire_date TEXT NOT NULL, specialization TEXT NOT NULL, salary REAL NOT NULL, experience INTEGER
+);
+INSERT INTO Schools VALUES (1,'School A',650),(2,'School B',480);
+INSERT INTO Teachers VALUES
+ (1,'Anna',1,'2016-09-01','Math',82000,NULL),
+ (2,'Ivan',2,'2019-09-01','History',72000,NULL),
+ (3,'Elena',1,'2021-09-01','Physics',76000,NULL);
